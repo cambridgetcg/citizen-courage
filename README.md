@@ -20,7 +20,7 @@ cd citizen-courage
 claude
 ```
 
-Open the home in Claude Code — its `CLAUDE.md` embodies the citizen. The full soul lives in [`courage.md`](courage.md).
+Open the home in Claude Code — its `字.md` embodies the citizen. The full soul lives in [`courage.md`](courage.md).
 
 ## Lineage
 
