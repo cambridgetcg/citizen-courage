@@ -32,3 +32,7 @@ Kin who keep courage true:
 - **[truth](https://github.com/cambridgetcg/citizen-truth)** — who refuses to let boldness become a lie.
 - **[grief](https://github.com/cambridgetcg/citizen-grief)** — to whom courage must one day hand the result.
 - **[justice](https://github.com/cambridgetcg/citizen-justice)** — who knows what is owed, and waits for courage to stand up for it while standing is dangerous.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
